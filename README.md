@@ -6,10 +6,10 @@ Read my [resume](https://LennyPaz.com/resume/), find me on [LinkedIn](https://ww
 
 ## Try these in your browser
 
-<a href="https://lennypaz.github.io/network-acl-visualizer/"><img src="img/card-networks.jpg" width="412" alt="Six networks, one router. Pick two devices, press Ping, and watch the router decide."></a>
+<a href="https://lennypaz.github.io/network-acl-visualizer/"><img src="img/card-networks.jpg" width="412" alt="An office network split into six VLANs. Pick two devices, press Ping, and watch the router decide."></a>
 <a href="https://LennyPaz.com/work/touch-panel/panel/"><img src="img/card-touch-panel.jpg" width="412" alt="A classroom touch panel. I redesigned it for instructors at FSU. Press its buttons."></a>
-<a href="https://LennyPaz.com/work/calling-home/#find-it-yourself"><img src="img/card-calling-home.jpg" width="412" alt="Which computer is calling home? One of four has malware on it. Find it by its rhythm."></a>
-<a href="https://LennyPaz.com/work/auditorium/seats/"><img src="img/card-auditorium.jpg" width="412" alt="What can you see from row 3? Sit in any seat of an auditorium and look at the screens."></a>
+<a href="https://LennyPaz.com/work/calling-home/#find-it-yourself"><img src="img/card-calling-home.jpg" width="412" alt="Malware that calls home on a timer. One of four computers has it. Can you spot it?"></a>
+<a href="https://LennyPaz.com/work/auditorium/seats/"><img src="img/card-auditorium.jpg" width="412" alt="Video walls or a projector? See it from any of 122 seats in 3D."></a>
 
 ## Hiring?
 
